@@ -462,3 +462,7 @@ sound format), and
 [face_recognition](https://github.com/ageitgey/face_recognition) by Adam Geitgey (both MIT), which
 uses [dlib](http://dlib.net). Not made by or connected with Ring, Amazon or Eufy. MIT licence: see
 [LICENSE](LICENSE).
+
+## Shout me a coffee
+
+Agentic doorbell is free. If it made your day a bit easier and you'd like to say thanks, you can [shout me a coffee](https://buy.stripe.com/3cIdR8deM30bexRaYl6Vq0s), any amount you like.
